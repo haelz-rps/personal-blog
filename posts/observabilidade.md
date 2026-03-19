@@ -26,7 +26,7 @@ Além disso, para trazer mais domínio, podemos nos inspirar em algumas pergunta
 - Você consegue entender o que qualquer usuário em particular do seu software pode estar experimentando a qualquer momento?
 - Você consegue ver rapidamente qualquer seção transversal do desempenho do sistema com a qual você se preocupa, desde visualizações agregadas de nível superior, até as solicitações únicas e exatas do usuário que podem estar contribuindo para qualquer lentidão (e em qualquer lugar intermediário)?
 
-Esses são alguns questionamentos que podem ser feitos à sua Observabilidade. Então, com isso descrito, uma nova visão para ela seria que a Observabilidade é a capacidade de *identificar, explicar e entender* o seu sistema, não importa se é algo novo ou completamente desconhecido ou bizarro. Você deve ser capaz de conseguir lidar com isso sem precisar definir ou prever algo. Se você consegue fazer isso sem precisar de um código novo, você provavelmente tem Observabilidade.
+Quando analisamos os 3 pilares, podemos ter alguns questionamento sobre o papel de cada um na construção da observabilidade.  
 
 # Métricas
 
@@ -83,7 +83,7 @@ Quanto maior a dimensionalidade do seu sistema, maior será a possibilidade de e
 
 Seguindo o exemplo com a métrica http_requests_total, poderíamos ter algo assim:
 
-```bash
+```jsoh
    http_requests_total{
 	   path="/api/orders",
 	   method="POST",
@@ -93,7 +93,7 @@ Seguindo o exemplo com a métrica http_requests_total, poderíamos ter algo assi
 	   customer_tier="premium"} 5
 ```
 
-Com isso, podemos dizer que alta cardinalidade e alta dimensionalidade estão intrinsecamente ligadas à Observabilidade.
+Então, com isso descrito, uma nova visão para ela seria que a Observabilidade é a capacidade de *identificar, explicar e entender* o seu sistema, não importa se é algo novo ou completamente desconhecido ou bizarro. Você deve ser capaz de conseguir lidar com isso sem precisar definir ou prever algo. Se você consegue fazer isso sem precisar de um código novo, você provavelmente tem Observabilidade.
 
 Trazendo ainda mais contexto sobre Observabilidade e como é possível aplicar isso em diferentes perspectivas de seu ambiente. Ela é capaz de entregar desde melhorias em nível de software, como também melhorar a vida dos times envolvidos na sua criação:
 
@@ -104,7 +104,7 @@ Trazendo ainda mais contexto sobre Observabilidade e como é possível aplicar i
 
 Em muitas discussões sobre **Observabilidade**, o foco desvia-se rapidamente para as ferramentas. A conversa se torna uma lista de nomes — **Prometheus**, **Grafana**, **Jaeger**, **OpenTelemetry** — e suas funcionalidades específicas, como dashboards, alertas e rastreamento de requisições.
 
-Embora essas ferramentas sejam essenciais, a discussão sobre elas, isoladamente, ignora o verdadeiro valor que a **Observabilidade** proporciona. O ponto principal não é ter um painel bonito ou gráficos coloridos, mas sim a **capacidade que essas ferramentas oferecem às equipes**.
+Embora essas ferramentas sejam essenciais, a discussão sobre elas, isoladamente, ignora o verdadeiro valor que a **Observabilidade** proporciona. O ponto principal não é ter um dashboard bonito ou coloridos, mas sim a **capacidade que essas ferramentas oferecem às equipes**.
 
  Se a observabilidade for definida por três pilares, eles deveriam ser: **alta cardinalidade, alta dimensionalidade e explorabilidade**. A observabilidade surge para “resolver” problemas (*unknown-unknowns*).
 
@@ -138,14 +138,18 @@ Chegando ao fim deste artigo, a ideia de que Observabilidade é um pilar formado
 
 # Referências
 
-[Control Theory](https://en.wikipedia.org/wiki/Control_theory)
+[Control Theory](https://en.wikipedia.org/wiki/Control_theory)  
 
-[Observability Engineering: Achieving Production Excellence](https://a.co/d/5jrMK9d)
+[Observability Engineering: Achieving Production Excellence](https://a.co/d/5jrMK9d)  
 
-[Grafana](https://grafana.com/docs/grafana-cloud/introduction/what-is-observability/)
+[Grafana](https://grafana.com/docs/grafana-cloud/introduction/what-is-observability/)  
 
-[OpenTelemetry](https://opentelemetry.io/docs/concepts/observability-primer/)
+[OpenTelemetry](https://opentelemetry.io/docs/concepts/observability-primer/)  
 
-[fidelissauro.dev](https://fidelissauro.dev/resiliencia/)
+[fidelissauro.dev](https://fidelissauro.dev/resiliencia/)  
 
-[Charity Majors](https://charity.wtf/)
+[Charity Majors](https://charity.wtf/)  
+
+[Observability: the present and future, with Charity Majors](https://www.youtube.com/watch?v=SvEjS4-2WJQ)
+
+[Cardinality is key](https://www.robustperception.io/cardinality-is-key/)
