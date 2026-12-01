@@ -1,4 +1,5 @@
 import { getPostData, getAllPostIds } from '@/lib/posts';
+import { formatDate } from '@/lib/date';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
@@ -42,7 +43,7 @@ export default async function Post({ params }: { params: Promise<{ id: string }>
               <div>
                 <div className="fw-bold">{postData.author}</div>
                 <div className="text-muted">
-                  <span>{new Date(postData.date).toLocaleDateString('pt-BR', { month: 'long', day: 'numeric' })}</span>
+                  <span>{formatDate(postData.date)}</span>
                 </div>
               </div>
             </div>

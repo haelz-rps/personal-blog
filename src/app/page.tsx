@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getSortedPostsData } from '@/lib/posts';
+import { formatDate } from '@/lib/date';
 
 export default function Home() {
   const allPostsData = getSortedPostsData();
@@ -28,7 +29,7 @@ export default function Home() {
                   </Link>
                   <div className="text-muted">
                     <small>
-                      {new Date(post.date).toLocaleDateString('pt-BR', { month: 'long', day: 'numeric' })}
+                      {formatDate(post.date)}
                     </small>
                     <span className="mx-1">·</span>
                     {post.tags?.map((tag) => (
