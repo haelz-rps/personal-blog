@@ -26,7 +26,7 @@ export default async function About() {
             </a>
           </div>
         </header>
-        <section className="fs-5 lh-lg" dangerouslySetInnerHTML={{ __html: about.contentHtml }} />
+        <section className="about-content fs-5 lh-lg" dangerouslySetInnerHTML={{ __html: about.contentHtml }} />
       </div>
     </div>
   );
