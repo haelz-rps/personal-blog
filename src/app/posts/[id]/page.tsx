@@ -55,7 +55,7 @@ export default async function Post({ params }: { params: Promise<{ id: string }>
             <div></div>
             <div className="mb-3">
               {postData.tags?.map((tag) => (
-                <Link key={tag} href={`/tags/${tag}`} className="badge bg-light text-dark text-decoration-none me-1">
+                <Link key={tag} href={`/tags/${encodeURIComponent(tag)}`} className="badge bg-light text-dark text-decoration-none me-1">
                   {tag}
                 </Link>
               ))}

@@ -30,7 +30,7 @@ Quando analisamos os 3 pilares, podemos ter alguns questionamentos sobre o papel
 
 # Métricas
 
-As métricas não retêm o contexto do evento individual. Elas são medidas distintas e, geralmente, desconectadas uma das outras, o que impede a reconstrução exata do que aconteceu durante a vida útil de uma requisição ou um problema específico. 
+As métricas não retêm o contexto do evento individual. Elas são medidas distintas e, geralmente, desconectadas umas das outras, o que impede a reconstrução exata do que aconteceu durante a vida útil de uma requisição ou um problema específico. 
 Em suma, as métricas são limitadas para servir como o bloco de construção fundamental da observabilidade.
 
 # Logs
@@ -49,7 +49,7 @@ O bloco de construção necessário para a observabilidade é o **evento estrutu
 
 # Trace
 
-O trace, ou melhor, o *trace span*, é um conjunto de informações capturadas durante uma request. Portanto, o *trace* é uma **montagem** ou **visualização** que conecta múltiplos eventos, o que a torna uma forma de visualizar as dependências e o tempo de execução de uma requisição em diferentes componentes do seu ambiente. 
+O trace, ou melhor, o *trace span*, é um conjunto de informações capturadas durante uma request. Portanto, o *trace* é uma **montagem** ou **visualização** que conecta múltiplos eventos, o que o torna uma forma de visualizar as dependências e o tempo de execução de uma requisição em diferentes componentes do seu ambiente. 
 
 Em resumo, os *traces* são uma **capacidade** ou um **resultado** da observabilidade, pois dependem dos **eventos estruturados** como seus blocos de construção fundamentais. A simples existência de *traces* (ou métricas e logs) não torna um sistema observável; a capacidade de **analisar iterativamente** os dados de alta cardinalidade e dimensionalidade contidos nesses eventos é que o faz.
 
@@ -95,7 +95,7 @@ Seguindo o exemplo com a métrica http_requests_total, poderíamos ter algo assi
 
 Então, com isso descrito, uma nova visão para ela seria que a Observabilidade é a capacidade de *identificar, explicar e entender* o seu sistema, não importa se é algo novo ou completamente desconhecido ou bizarro. Você deve ser capaz de conseguir lidar com isso sem precisar definir ou prever algo. Se você consegue fazer isso sem precisar de um código novo, você provavelmente tem Observabilidade.
 
-Trazendo ainda mais contexto sobre Observabilidade e como é possível aplicar isso em diferentes perspectivas de seu ambiente. Ela é capaz de entregar desde melhorias em nível de software, como também melhorar a vida dos times envolvidos na sua criação:
+Trazendo ainda mais contexto sobre Observabilidade e como é possível aplicar isso em diferentes perspectivas de seu ambiente, ela é capaz de entregar não só melhorias em nível de software, como também melhorar a vida dos times envolvidos na sua criação:
 
 - Sistemas sustentáveis e qualidade de vida para engenheiros
     - Este objetivo pode parecer ambicioso para alguns, mas a realidade é que a **qualidade de vida do engenheiro e a sustentabilidade dos sistemas estão intimamente ligadas**. Sistemas que são observáveis são mais fáceis de possuir e manter, melhorando a qualidade de vida do engenheiro que os gerencia. Engenheiros que gastam mais da metade do tempo trabalhando em atividades que não geram valor para o cliente (**toil**) relatam taxas mais altas de **burnout**, apatia e **moral mais baixo da equipe de engenharia**.
@@ -108,7 +108,7 @@ Embora essas ferramentas sejam essenciais, a discussão sobre elas, isoladamente
 
 Se a observabilidade for definida por três pilares, eles deveriam ser: **alta cardinalidade, alta dimensionalidade e explorabilidade**. A observabilidade surge para “resolver” problemas (*unknown-unknowns*).
 
-# Encontrando e dando mais maturidade a Observabilidade
+# Encontrando e dando mais maturidade à Observabilidade
 
 ## Responda a falhas do sistema com resiliência
 
@@ -124,7 +124,7 @@ Talvez o maior pesadelo dos backlogs sejam as dívidas técnicas. É muito comum
 
 ## Prevendo novas releases
 
-O valor de um software muitas vezes é medido quando novas features ou otimizações são feitas, ou seja, quando alcança os usuários. Antes de chegar à produção, uma série de processos é feita (ou deveria ser). O processo de CI/CD é indiscutivelmente importante para a construção de um software estável, obviamente se ele for bem construído. A observabilidade acaba tendo espaço aqui também: você consegue entender, durante a construção da nova release e até durante o deploy, qualquer problema de performance e erros, o que permite que muitas vezes você consiga se adiantar a uma eventual falha. Nesse sentido, a Observabilidade pode trazer *Confiabilidade* para sua nova versão. Se você tem uma boa instrumentação, deve ser capaz de comparar a nova versão com a anterior a fim de encontrar qualquer falha ou até mesmo validar sua nova versão rapidamente.
+O valor de um software muitas vezes é medido quando novas features ou otimizações são feitas, ou seja, quando alcançam os usuários. Antes de chegar à produção, uma série de processos é feita (ou deveria ser). O processo de CI/CD é indiscutivelmente importante para a construção de um software estável, obviamente se ele for bem construído. A observabilidade acaba tendo espaço aqui também: você consegue entender, durante a construção da nova release e até durante o deploy, qualquer problema de performance e erros, o que permite que muitas vezes você consiga se adiantar a uma eventual falha. Nesse sentido, a Observabilidade pode trazer *Confiabilidade* para sua nova versão. Se você tem uma boa instrumentação, deve ser capaz de comparar a nova versão com a anterior a fim de encontrar qualquer falha ou até mesmo validar sua nova versão rapidamente.
 
 ## Entenda o comportamento do usuário
 
@@ -134,7 +134,7 @@ Esses são apenas alguns lugares onde a observabilidade pode ajudar a melhorar, 
 
 # Conclusão
 
-Chegando ao fim deste artigo, a ideia de que Observabilidade é um pilar formado por métrica, log e trace não apenas limita o escopo de atuação, como também ignora a complexidade necessária para se alcançar uma boa observabilidade. Quantas vezes apenas os dashboards no Grafana, ou em qualquer outro lugar, não foram úteis para encontrar um erro ou até mesmo para se conseguir enxergar uma falha que poderia estar bem explícita. A observabilidade te faz explorar o sistema em busca de respostas.
+Chegando ao fim deste artigo, a ideia de que Observabilidade é um pilar formado por métrica, log e trace não apenas limita o escopo de atuação, como também ignora a complexidade necessária para se alcançar uma boa observabilidade. Quantas vezes apenas os dashboards no Grafana, ou em qualquer outro lugar, não foram úteis para encontrar um erro ou até mesmo para se conseguir enxergar uma falha que poderia estar bem explícita? A observabilidade te faz explorar o sistema em busca de respostas.
 
 # Referências
 

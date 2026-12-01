@@ -10,12 +10,14 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ tag: string }> }) {
-  const { tag } = await params;
+  // O parâmetro chega codificado quando a tag tem acento ou espaço
+  const tag = decodeURIComponent((await params).tag);
   return { title: `Tag: ${tag}` };
 }
 
 export default async function TagPage({ params }: { params: Promise<{ tag: string }> }) {
-  const { tag } = await params;
+  // O parâmetro chega codificado quando a tag tem acento ou espaço
+  const tag = decodeURIComponent((await params).tag);
 
   return (
     <div className="row justify-content-center">
