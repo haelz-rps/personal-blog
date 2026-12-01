@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { PostSummary } from '@/lib/posts';
 import { formatDate } from '@/lib/date';
+import { withBasePath } from '@/lib/base-path';
 
 export default function PostList({ posts }: { posts: PostSummary[] }) {
   return (
@@ -12,7 +13,7 @@ export default function PostList({ posts }: { posts: PostSummary[] }) {
               <div className="col-md-8">
                 <div className="d-flex align-items-center mb-2">
                   <img 
-                    src={post.author_image} 
+                    src={withBasePath(post.author_image)} 
                     alt={post.author} 
                     width="24" 
                     height="24" 
@@ -38,7 +39,7 @@ export default function PostList({ posts }: { posts: PostSummary[] }) {
               </div>
               <div className="col-md-4 mt-3 mt-md-0">
                 <Link href={`/posts/${post.id}`}>
-                  <img src={post.post_image} className="img-fluid" alt={post.title} />
+                  <img src={withBasePath(post.post_image)} className="img-fluid" alt={post.title} />
                 </Link>
               </div>
             </div>

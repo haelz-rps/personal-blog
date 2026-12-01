@@ -1,5 +1,6 @@
 import { getPostData, getAllPostIds } from '@/lib/posts';
 import { formatDate } from '@/lib/date';
+import { withBasePath, withBasePathInHtml } from '@/lib/base-path';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
@@ -34,7 +35,7 @@ export default async function Post({ params }: { params: Promise<{ id: string }>
              <h1 className="fw-bolder mb-3">{postData.title}</h1>
             <div className="d-flex align-items-center mb-3">
               <img 
-                src={postData.author_image} 
+                src={withBasePath(postData.author_image)} 
                 alt={postData.author} 
                 width="48" 
                 height="48" 
@@ -61,7 +62,7 @@ export default async function Post({ params }: { params: Promise<{ id: string }>
               ))}
             </div>
           </header>
-          <section className="mb-5 fs-5 lh-lg" dangerouslySetInnerHTML={{ __html: postData.contentHtml }} />
+          <section className="mb-5 fs-5 lh-lg" dangerouslySetInnerHTML={{ __html: withBasePathInHtml(postData.contentHtml) }} />
           <Link href="/" className="btn btn-outline-secondary">← Voltar para a Home</Link>
         </article>
       </div>

@@ -1,4 +1,5 @@
 import { getAboutData } from '@/lib/about';
+import { withBasePath, withBasePathInHtml } from '@/lib/base-path';
 
 export const metadata = {
   title: 'Sobre',
@@ -12,7 +13,7 @@ export default async function About() {
       <div className="col-lg-8">
         <header className="d-flex flex-column flex-sm-row align-items-center text-center text-sm-start gap-4 mb-4 border-bottom pb-4">
           <img
-            src={about.photo}
+            src={withBasePath(about.photo)}
             alt={about.name}
             width="128"
             height="128"
@@ -26,7 +27,7 @@ export default async function About() {
             </a>
           </div>
         </header>
-        <section className="about-content fs-5 lh-lg" dangerouslySetInnerHTML={{ __html: about.contentHtml }} />
+        <section className="about-content fs-5 lh-lg" dangerouslySetInnerHTML={{ __html: withBasePathInHtml(about.contentHtml) }} />
       </div>
     </div>
   );
