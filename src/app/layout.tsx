@@ -22,6 +22,14 @@ export default function RootLayout({
               <Link href="/" className="text-dark text-decoration-none fs-4 fw-bold">
                 Technical Blog
               </Link>
+              <div className="d-flex gap-3">
+                <Link href="/" className="text-dark text-decoration-none">
+                  Artigos
+                </Link>
+                <Link href="/sobre" className="text-dark text-decoration-none">
+                  Sobre
+                </Link>
+              </div>
             </nav>
           </div>
         </header>

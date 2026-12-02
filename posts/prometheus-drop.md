@@ -1,5 +1,5 @@
 ---
-title: 'Prometheus - Métricas não usadas… como encontra-las'
+title: 'Prometheus - Métricas não usadas… como encontrá-las'
 date: '2025-09-15'
 author: 'Raphael Santos'
 author_image: '/images/me.jpg'

@@ -46,6 +46,16 @@ export function getSortedPostsData() {
   });
 }
 
+export type PostSummary = ReturnType<typeof getSortedPostsData>[number];
+
+export function getAllTags(): string[] {
+  return [...new Set(getSortedPostsData().flatMap((post) => post.tags ?? []))];
+}
+
+export function getPostsByTag(tag: string): PostSummary[] {
+  return getSortedPostsData().filter((post) => post.tags?.includes(tag));
+}
+
 export function getAllPostIds() {
   const fileNames = fs.readdirSync(postsDirectory);
 
